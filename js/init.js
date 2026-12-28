@@ -6,6 +6,23 @@
 
  jQuery(document).ready(function($) {
 
+   var themeButton = document.getElementById('themeToggle');
+   var colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
+
+   function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (themeButton) themeButton.setAttribute('aria-pressed', String(theme === 'dark'));
+   }
+
+   applyTheme(colorScheme.matches ? 'dark' : 'light');
+
+   if (themeButton) {
+      themeButton.addEventListener('click', function() {
+         var nextTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+         applyTheme(nextTheme);
+      });
+   }
+
 /*----------------------------------------------------*/
 /* Smooth Scrolling
 ------------------------------------------------------ */
