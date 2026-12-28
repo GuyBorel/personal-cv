@@ -135,7 +135,16 @@ header#home:before {
    text-align: left;
 }
 
+.row.banner:before,
+.row.banner:after,
+#portfolio-wrapper:before,
+#portfolio-wrapper:after {
+   display: none;
+}
+
 header .banner-text {
+   grid-column: 1;
+   grid-row: 1;
    width: 100%;
    text-align: left;
 }
@@ -251,6 +260,8 @@ header .scrolldown a:hover {
 
 .hero-visual {
    position: relative;
+   grid-column: 2;
+   grid-row: 1;
    display: grid;
    width: min(100%, 42rem);
    aspect-ratio: 1;
@@ -540,13 +551,13 @@ ul#nav li.current a {
    background: var(--canvas);
 }
 
-#resume h1 {
+#resume h2 {
    font: 600 1.3rem/1.5 "opensans-semibold", "Segoe UI", sans-serif;
    letter-spacing: .12em;
    text-transform: uppercase;
 }
 
-#resume h1 span {
+#resume h2 span {
    padding-bottom: .7rem;
    border-color: #6ea747;
 }
@@ -659,7 +670,7 @@ ul#nav li.current a {
    background: var(--surface-raised);
 }
 
-#portfolio h1 {
+#portfolio h2 {
    margin: 0 0 4rem;
    color: var(--ink);
    font: 700 clamp(3rem, 5vw, 4.8rem)/1.12 "opensans-bold", "Segoe UI", sans-serif;
@@ -936,6 +947,11 @@ footer .copyright li {
       padding: 1rem 0;
    }
 
+   header .banner-text {
+      grid-column: 1;
+      grid-row: 1;
+   }
+
    header .banner-text h1 {
       max-width: 62rem;
       font-size: clamp(4.2rem, 10vw, 6.4rem);
@@ -946,6 +962,8 @@ footer .copyright li {
    }
 
    .hero-visual {
+      grid-column: 1;
+      grid-row: 2;
       width: min(72vw, 32rem);
       margin: 0 auto;
    }
@@ -1089,7 +1107,7 @@ footer .copyright li {
       gap: 1.6rem;
    }
 
-   #portfolio h1 {
+   #portfolio h2 {
       margin-bottom: 2.8rem;
    }
 
