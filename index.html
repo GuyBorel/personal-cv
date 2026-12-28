@@ -3,8 +3,8 @@
 <head>
 
     <meta charset="utf-8">
-    <title data-i18n="page.title">Guy Borel Tabueu Kamga – Fullstack Entwickler</title>
-    <meta name="description" content="Portfolio von Guy Borel Tabueu Kamga: Fullstack- und Frontend-Entwicklung mit Java, Spring Boot, Angular und React." data-i18n-attr="content:page.description">
+    <title data-i18n="page.title">Guy Borel Tabueu Kamga – Java Software Engineer &amp; DevOps</title>
+    <meta name="description" content="Portfolio von Guy Borel Tabueu Kamga: Java Software Engineering, Spring Boot, Angular, Docker, Kubernetes und CI/CD." data-i18n-attr="content:page.description">
     <meta name="author" content="Guy Borel Tabueu Kamga">
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,9 +52,9 @@
 
     <div class="row banner">
         <div class="banner-text">
-            <h1 class="responsive-headline" data-i18n="hero.title">Ich bin Guy Borel Tabueu Kamga.</h1>
-            <p class="subheadline" data-i18n="hero.subtitle">Ich entwickle skalierbare Webanwendungen mit Java, Spring Boot, Angular und React.</p>
-            <p class="hero-intro"><span data-i18n="hero.intro">Ich habe einen Masterabschluss in Informatik und begeistere mich für neue Technologien und Softwareentwicklung.</span>
+            <h1 class="responsive-headline" data-i18n="hero.title">Java Software Engineer &amp; DevOps-Enthusiast.</h1>
+            <p class="subheadline" data-i18n="hero.subtitle">Ich entwickle zuverlässige Backend-Systeme und automatisiere ihren Weg in Produktion.</p>
+            <p class="hero-intro"><span data-i18n="hero.intro">Mit einem Masterabschluss in Informatik verbinde ich Java, Spring Boot, Docker, Kubernetes und CI/CD – mit einem klaren Fokus auf Qualität, Wartbarkeit und Automatisierung.</span>
                 <a class="smoothscroll" href="#about" data-i18n="hero.aboutLink">Mehr über mich</a>.
             </p>
             <hr/>
@@ -94,9 +94,9 @@
             <h2 data-i18n="about.title">Über mich</h2>
 
             <p data-i18n="about.description">
-                Ich bin Master-Absolvent der Informatik an der Ostfalia Hochschule. Mein Schwerpunkt liegt auf Java,
-                modernen Webtechnologien wie Angular und React sowie Softwaretests. Ich arbeite gern im Team und
-                entwickle eigenverantwortlich zuverlässige, gut wartbare IT-Lösungen.
+                Ich bin Java Software Engineer und Master-Absolvent der Informatik an der Ostfalia Hochschule.
+                Meine Arbeit verbindet saubere Backend-Architektur, automatisierte Tests und moderne DevOps-Praktiken.
+                Ich entwickle Services mit Java und Spring Boot, integriere sie in CI/CD-Pipelines und betreibe sie mit Docker und Kubernetes.
             </p>
 
             <div class="row">
@@ -116,11 +116,11 @@
                     <div class="resume-actions">
                         <button id="showPreview" type="button" aria-controls="pdfPreview" aria-expanded="false" data-i18n="cv.preview">Lebenslauf Vorschau anzeigen</button>
                         <div id="pdfPreview" class="pdf-preview" hidden>
-                            <iframe src="Lebenslauf.pdf" title="Lebenslauf von Guy Borel Tabueu Kamga" width="100%" height="600" loading="lazy" data-i18n-attr="title:cv.frame">
+                            <iframe src="lebenslauf.pdf" title="Lebenslauf von Guy Borel Tabueu Kamga" width="100%" height="600" loading="lazy" data-i18n-attr="title:cv.frame">
                                 <span data-i18n="cv.noPreview">Ihr Browser unterstützt keine PDF-Anzeige.</span>
                             </iframe>
                         </div>
-                        <a class="button" download="Lebenslauf_Guy_Borel_Tabueu_Kamga.pdf" href="Lebenslauf.pdf">
+                        <a class="button" download="Lebenslauf_Guy_Borel_Tabueu_Kamga.pdf" href="lebenslauf.pdf">
                             <i class="fa fa-download" aria-hidden="true"></i>
                             <span data-i18n="cv.download">Lebenslauf herunterladen</span>
                         </a>
@@ -342,7 +342,24 @@
             </ul>
 
             <h3 data-i18n="resume.technology">Technologien</h3>
-            <ul>
+            <div class="technology-grid" aria-label="Technology focus" data-i18n-attr="aria-label:resume.technology">
+                <article class="technology-card">
+                    <i class="fa fa-code" aria-hidden="true"></i>
+                    <h4 data-i18n="resume.backendTitle">Backend Engineering</h4>
+                    <p data-i18n="resume.backendSkills">Java · Spring Boot · REST APIs · Microservices</p>
+                </article>
+                <article class="technology-card">
+                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                    <h4 data-i18n="resume.devopsTitle">DevOps &amp; Delivery</h4>
+                    <p data-i18n="resume.devopsSkills">Git · Docker · Kubernetes · CI/CD · Linux</p>
+                </article>
+                <article class="technology-card">
+                    <i class="fa fa-check-circle" aria-hidden="true"></i>
+                    <h4 data-i18n="resume.qualityTitle">Quality Engineering</h4>
+                    <p data-i18n="resume.qualitySkills">JUnit · Mockito · Testautomatisierung · Code Reviews</p>
+                </article>
+            </div>
+            <ul class="technology-list">
                 <li><strong data-i18n="resume.programmingLanguages">Programmiersprachen:</strong> Java, Python, C/C++, JavaScript (ES6+), TypeScript, HTML5, CSS3</li>
                 <li><strong data-i18n="resume.frameworks">Frameworks &amp; Plattformen:</strong> Angular, React, Node.js, Spring Boot, Gradle, Maven</li>
                 <li><strong data-i18n="resume.tools">Tools &amp; DevOps:</strong> Git, GitLab, GitHub, Docker, Linux, Windows, CI/CD-Pipelines</li>

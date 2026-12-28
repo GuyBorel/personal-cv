@@ -534,6 +534,46 @@ footer .copyright {
    color: #bdb7ca;
 }
 
+.technology-grid {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 1.2rem;
+   margin: 1.6rem 0 2.4rem;
+}
+
+.technology-card {
+   min-height: 16rem;
+   padding: 2rem;
+   border: 1px solid var(--portfolio-border);
+   border-top: 0.4rem solid var(--portfolio-violet);
+   border-radius: 0.8rem;
+   background: #fff;
+}
+
+.technology-card > i {
+   display: block;
+   margin-bottom: 1.2rem;
+   color: var(--portfolio-violet);
+   font-size: 2.4rem;
+}
+
+.technology-card h4 {
+   margin-bottom: 0.8rem;
+   color: var(--portfolio-ink);
+   font-size: 1.6rem;
+}
+
+.technology-card p {
+   margin: 0;
+   color: var(--portfolio-muted);
+   font-size: 1.25rem;
+   line-height: 1.7;
+}
+
+.technology-list {
+   margin-top: 0;
+}
+
 @media (max-width: 767px) {
    header {
       padding: 8rem 2rem 5rem;
@@ -581,6 +621,10 @@ footer .copyright {
    .language-selector .language-button {
       min-width: 4.4rem;
       min-height: 4rem;
+   }
+
+   .technology-grid {
+      grid-template-columns: 1fr;
    }
 }
 
